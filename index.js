@@ -5,6 +5,10 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+app.get("/", (req, res) => {
+  res.send("Signal Backend is running 🚀");
+});
+
 app.post("/predict", (req, res) => {
   res.json({
     result: "AI கணிப்பின் படி இன்று சிறிய உயர்வு இருக்கலாம்."
